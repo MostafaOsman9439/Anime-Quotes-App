@@ -1,0 +1,94 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at center, #2a2b36 0%, #111217 100%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  padding: 20px;
+}
+
+.quote-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  padding: 40px;
+  border-radius: 24px;
+  width: 100%;
+  max-width: 550px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+  position: relative;
+  transition: transform 0.3s ease;
+}
+
+.quote-card:hover {
+  transform: translateY(-5px);
+}
+
+.quote-icon {
+  font-size: 80px;
+  color: rgba(157, 78, 221, 0.2); 
+  line-height: 1;
+  margin-bottom: -10px;
+}
+
+.quote-text {
+  color: #f1f1f1;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.6;
+  margin-bottom: 25px;
+  font-style: italic;
+}
+
+.quote-author {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-bottom: 35px;
+}
+
+.character-name {
+  color: #9d4edd; 
+  font-weight: 600;
+  font-size: 18px;
+  letter-spacing: 0.5px;
+}
+
+.anime-title {
+  color: #8a8a93;
+  font-size: 14px;
+  font-weight: 300;
+}
+
+.btn-next {
+  background: linear-gradient(135deg, #7b2cbf 0%, #9d4edd 100%);
+  border: none;
+  color: #fff;
+  padding: 14px 28px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(157, 78, 221, 0.4);
+  transition: all 0.3s ease;
+}
+
+.btn-next:hover {
+  background: linear-gradient(135deg, #9d4edd 0%, #c77dff 100%);
+  box-shadow: 0 6px 20px rgba(157, 78, 221, 0.6);
+  transform: scale(1.02);
+}
+
+.btn-next:active {
+  transform: scale(0.98);
+}
